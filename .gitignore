@@ -1,0 +1,10 @@
+# Local settings, connections and secrets are never committed
+.mcp.json
+mcp.json
+.env
+.env.*
+.claude/settings.local.json
+# Scratch files
+.scratch/
+__pycache__/
+.DS_Store
